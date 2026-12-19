@@ -18,13 +18,19 @@ I’m a **Senior Software Engineer II at Tempus AI**, a precision medicine compa
 
 At Tempus, I was the sole engineer on the infectious disease team and also served as an AI engineering lead. I previously helped build Alluxo’s financial dashboard and went on to lead its engineering team. I co-owned Own It Technologies, where we built Own the Spot, a skate app that grew to about 30,000 users.
 
-### `02 / WORKBENCH` · [NERV](https://skate.dev/writing/nerv/)
+### `02 / RECENT NOTES`
+
+#### [NERV: I just wanted a better new tab](https://skate.dev/writing/nerv/)
 
 A personal dashboard that started as a better new-tab page.
 
 [![NERV write-up: an illustrated circuit connects search, bookmarks, and status around a central dial](assets/nerv-plate.svg)](https://skate.dev/writing/nerv/)
 
-### `03 / NOTES` · [What happens at the date line?](https://skate.dev/writing/map-clustering-revisited/)
+#### [Hermes, what should I practice next?](https://skate.dev/writing/hermes/)
+
+An experiment in getting a local AI agent to quiz me on my notes.
+
+### `03 / ARCHIVE` · [What happens at the date line?](https://skate.dev/writing/map-clustering-revisited/)
 
 One bug we hit building Own the Spot: a short pan across 180 degrees could crash the map.
 
