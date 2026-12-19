@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="166" viewBox="0 0 960 166">
+  <title>Longitude wrap plate</title>
+  <desc>Two points near opposite edges of a flat map sit next to each other on a globe. A short eastward pan exits at +180 and reenters at -180.</desc>
+  <rect x="1" y="1" width="958" height="164" rx="6" fill="#0b0a0b" stroke="#584656" stroke-width="2"/>
+  <path d="M30 19H19v11m911-11h11v11M19 136v11h11m911-11v11h-11M233 20v126" fill="none" stroke="#584656" stroke-width="2"/>
+  <text x="39" y="71" fill="#e4b46a" font-family="ui-monospace, Menlo, monospace" font-size="21" letter-spacing="2">PLATE / 03</text>
+  <text x="38" y="110" fill="#f2e7d4" font-family="Georgia, serif" font-size="34">Longitude</text>
+  <g fill="none" stroke="#584656" stroke-width="1.5">
+    <rect x="309" y="31" width="558" height="90"/>
+    <path d="M309 53h558M309 76h558m-558 23h558M402 31v90m93-90v90m93-90v90m93-90v90m93-90v90"/>
+    <path d="M309 76h558" stroke="#b685ab" stroke-dasharray="3 5"/>
+  </g>
+  <path d="M309 27v101m558-101v101" stroke="#b685ab" stroke-width="2"/>
+  <g fill="none" stroke="#e4b46a" stroke-width="2.3">
+    <path d="M834 76h61m-9-7 9 7-9 7M276 76h55m-9-7 9 7-9 7"/>
+    <circle cx="828" cy="76" r="6" fill="#0b0a0b"/>
+    <circle cx="344" cy="76" r="6" fill="#e4b46a"/>
+  </g>
+  <g fill="#bfb0ba" font-family="ui-monospace, Menlo, monospace" font-size="18" text-anchor="middle">
+    <text x="309" y="148">−180°</text>
+    <text x="588" y="148">0°</text>
+    <text x="867" y="148">+180°</text>
+  </g>
+</svg>

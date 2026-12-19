@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312">
+  <title>The returning field</title>
+  <desc>A brass Flower of Life turns the right half of the nameplate into a graduated instrument.</desc>
+  <defs>
+    <linearGradient id="ground" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#161017"/>
+      <stop offset=".56" stop-color="#0b0a0b"/>
+      <stop offset="1" stop-color="#050405"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f2e7d4"/>
+      <stop offset=".48" stop-color="#e4b46a"/>
+      <stop offset="1" stop-color="#b685ab"/>
+    </linearGradient>
+    <g id="ticks">
+      <path d="M0-131v13M0 131v-13M-131 0h13M131 0h-13"/>
+      <path d="M0-131v6M0 131v-6M-131 0h6M131 0h-6" transform="rotate(15)"/>
+      <path d="M0-131v6M0 131v-6M-131 0h6M131 0h-6" transform="rotate(30)"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="958" height="310" rx="8" fill="url(#ground)" stroke="#584656" stroke-width="2"/>
+  <rect x="22" y="22" width="916" height="268" fill="none" stroke="#584656"/>
+  <path d="M46 35H35v11m879-11h11v11M35 266v11h11m879-11v11h-11" fill="none" stroke="#e4b46a" stroke-width="3"/>
+  <path d="M55 47h416m-416 218h416M509 47v218" fill="none" stroke="#584656" stroke-width="1.5"/>
+  <path d="M55 47h46m-46 218h46M509 143v26" stroke="#e4b46a" stroke-width="2"/>
+  <g transform="translate(724 156)" fill="none">
+    <path d="M-199 0h398M0-133v266" stroke="#584656" stroke-dasharray="3 6"/>
+    <circle r="124" stroke="#584656" stroke-width="1.4"/>
+    <circle r="116" stroke="#584656" stroke-width="1.5" stroke-dasharray="2 5"/>
+    <circle r="102" stroke="#b685ab" stroke-opacity=".48" stroke-width="1.4"/>
+    <use href="#ticks" stroke="#e4b46a" stroke-width="1.6"/>
+    <use href="#ticks" stroke="#e4b46a" stroke-width="1.6" transform="rotate(45)"/>
+    <circle r="99" stroke="#e4b46a" stroke-width="2" stroke-dasharray="43 111" transform="rotate(-12)"/>
+    <path d="M-92-54 0-106l92 52v108L0 106l-92-52Z" stroke="#b685ab" stroke-opacity=".46" stroke-width="1.3"/>
+    <g stroke="url(#brass)" stroke-width="2.1">
+      <circle r="47"/>
+      <circle cy="-47" r="47"/>
+      <circle cx="40.7" cy="-23.5" r="47"/>
+      <circle cx="40.7" cy="23.5" r="47"/>
+      <circle cy="47" r="47"/>
+      <circle cx="-40.7" cy="23.5" r="47"/>
+      <circle cx="-40.7" cy="-23.5" r="47"/>
+    </g>
+    <circle r="3" fill="#f2e7d4"/>
+    <path d="m-151 0 5-5 5 5-5 5Zm292 0 5-5 5 5-5 5Z" fill="#0b0a0b" stroke="#e4b46a" stroke-width="1.7"/>
+  </g>
+  <path d="M514 160h44m327 0h36" stroke="#b685ab" stroke-opacity=".55"/>
+  <path d="M519 150h23m359 0h18" stroke="#e4b46a" stroke-opacity=".7"/>
+  <text x="58" y="84" fill="#e4b46a" font-family="ui-monospace, Menlo, monospace" font-size="21" letter-spacing="3">SKATE.DEV</text>
+  <text x="55" y="138" fill="#f2e7d4" font-family="Georgia, serif" font-size="52">The returning</text>
+  <text x="55" y="197" fill="#f2e7d4" font-family="Georgia, serif" font-size="62" font-style="italic">field</text>
+  <path d="m209 177 5-5 5 5-5 5Zm18 0h80" fill="none" stroke="#b685ab" stroke-width="1.4"/>
+  <text x="58" y="239" fill="#bfb0ba" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2">FIELD REGISTER</text>
+</svg>

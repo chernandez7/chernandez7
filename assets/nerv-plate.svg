@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="166" viewBox="0 0 960 166">
+  <title>NERV workbench plate</title>
+  <desc>An illustrative diagram, not a screenshot or a reading from the dashboard.</desc>
+  <rect x="1" y="1" width="958" height="164" rx="6" fill="#0b0a0b" stroke="#584656" stroke-width="2"/>
+  <path d="M30 19H19v11m911-11h11v11M19 136v11h11m911-11v11h-11M233 20v126" fill="none" stroke="#584656" stroke-width="2"/>
+  <text x="39" y="71" fill="#e4b46a" font-family="ui-monospace, Menlo, monospace" font-size="21" letter-spacing="2">PLATE / 02</text>
+  <text x="38" y="110" fill="#f2e7d4" font-family="Georgia, serif" font-size="34">Workbench</text>
+  <g fill="none" stroke="#584656" stroke-width="1.5">
+    <path d="M249 83h119m542 0h17M585 12v142" stroke-dasharray="3 5"/>
+    <rect x="268" y="31" width="123" height="33" rx="2"/>
+    <rect x="268" y="103" width="123" height="33" rx="2"/>
+    <rect x="793" y="66" width="117" height="34" rx="2"/>
+    <circle cx="585" cy="83" r="62"/>
+  </g>
+  <g fill="none" stroke="#e4b46a" stroke-width="2">
+    <circle cx="585" cy="83" r="54" stroke-dasharray="2 6" opacity=".8"/>
+    <path d="M391 47h70l27 28h36m-133 44h70l27-28h36m122-8h147"/>
+    <path d="m585 52 28 16v30l-28 16-28-16V68Zm-28 16 28 15 28-15m-28 15v31m-28-16 28-15 28 15m-28-46v31" stroke="#b685ab"/>
+    <circle cx="585" cy="52" r="3.5" fill="#0b0a0b"/>
+    <circle cx="585" cy="83" r="5" fill="#f2e7d4"/>
+    <circle cx="585" cy="114" r="3.5" fill="#0b0a0b"/>
+    <circle cx="719" cy="83" r="4" fill="#0b0a0b"/>
+  </g>
+  <g fill="#bfb0ba" font-family="ui-monospace, Menlo, monospace" font-size="17">
+    <text x="281" y="53">SEARCH</text>
+    <text x="281" y="125">BOOKMARKS</text>
+    <text x="809" y="89">STATUS</text>
+  </g>
+</svg>
