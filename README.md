@@ -2,7 +2,7 @@
 
 # Christopher Hernandez
 
-I’m a software engineer. [skate.dev](https://skate.dev/) is where I write about what I build, from skate maps to a new-tab page that got a little out of hand.
+I’m a software engineer. I write about what I build, from skate maps to a new-tab page that got a little out of hand.
 
 <p>
   <a href="https://skate.dev/work/"><img src="assets/icon-work.svg" width="20" height="20" alt=""> <strong>Work</strong></a>
@@ -14,7 +14,7 @@ I’m a software engineer. [skate.dev](https://skate.dev/) is where I write abou
 
 ## Field register
 
-### `01 / FIELD` · [skate.dev](https://skate.dev/)
+### `01 / FIELD` · [Personal site](https://skate.dev/)
 
 My personal site: engineering work, technical writing, and interactive drawings that can slip, pause, and pick up again.
 

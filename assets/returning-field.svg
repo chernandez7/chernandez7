@@ -46,7 +46,7 @@
   </g>
   <path d="M514 160h44m327 0h36" stroke="#b685ab" stroke-opacity=".55"/>
   <path d="M519 150h23m359 0h18" stroke="#e4b46a" stroke-opacity=".7"/>
-  <text x="58" y="84" fill="#e4b46a" font-family="ui-monospace, Menlo, monospace" font-size="21" letter-spacing="3">SKATE.DEV</text>
+  <text x="58" y="84" fill="#e4b46a" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2">CHRISTOPHER HERNANDEZ</text>
   <text x="55" y="138" fill="#f2e7d4" font-family="Georgia, serif" font-size="52">The returning</text>
   <text x="55" y="197" fill="#f2e7d4" font-family="Georgia, serif" font-size="62" font-style="italic">field</text>
   <path d="m209 177 5-5 5 5-5 5Zm18 0h80" fill="none" stroke="#b685ab" stroke-width="1.4"/>
